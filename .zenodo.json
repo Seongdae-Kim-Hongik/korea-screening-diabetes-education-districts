@@ -1,0 +1,22 @@
+{
+  "title": "Code for: district university education and medication-treated diabetes classifications among national health screening examinees in South Korea, 2011–2024",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "SNU College, Seoul National University",
+      "orcid": "0000-0002-1525-0091"
+    }
+  ],
+  "description": "Analysis code (Python and R-INLA) for a district-level Bayesian spatio-temporal study of medication-treated diabetes classifications among national health screening examinees in 229 South Korean districts, 2011–2024. Code only; no data, results or manuscript text are included.",
+  "keywords": [
+    "spatio-temporal model",
+    "R-INLA",
+    "diabetes",
+    "health screening",
+    "education",
+    "South Korea"
+  ]
+}

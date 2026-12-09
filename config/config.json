@@ -1,0 +1,53 @@
+{
+ "ho": "project",
+ "mock": false,
+ "panel": "입력/panel_kit.csv",
+ "models": "입력/models_kit.csv",
+ "area_map": "입력/area_map_229.csv",
+ "graphs": {
+  "g593": "입력/graph_593.graph",
+  "g577": "입력/graph_g577.graph",
+  "knn3": "입력/graph_knn3.graph",
+  "knn4": "입력/graph_knn4.graph",
+  "knn5": "입력/graph_knn5.graph"
+ },
+ "n_area": 229,
+ "year_start": 2011,
+ "n_time": 14,
+ "base_rows": "fit",
+ "base_n_rows": 3200,
+ "main_id": "S1_main",
+ "hyp_vars": [
+  "walking_rate",
+  "moderate_pa_rate",
+  "public_sport_fac_per100k",
+  "village_sport_fac_per100k",
+  "obesity_rate",
+  "smoking_rate",
+  "high_risk_drinking",
+  "general_recipient_rate",
+  "university_graduate_share",
+  "screening_uptake"
+ ],
+ "control_vars": [
+  "urban_population_share",
+  "physicians_per_1000",
+  "sex_ratio",
+  "fiscal_autonomy",
+  "pop80_share"
+ ],
+ "group_denominators": {
+  "대안43": 43,
+  "구조12": 12
+ },
+ "criteria": {
+  "credible_same_min": [
+   41,
+   43
+  ],
+  "same_direction_min": [
+   41,
+   43
+  ]
+ }
+}
